@@ -1,0 +1,181 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #102a43, #2874a6);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+/* NAVIGATION */
+nav {
+    background: #123456;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 12px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background: #2874a6;
+    border-radius: 5px;
+}
+
+/* HOME */
+.home {
+    background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.home h2 {
+    font-size: 36px;
+    color: #123456;
+    margin-bottom: 15px;
+}
+
+.home p {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+/* COMMON SECTIONS */
+.container {
+    background: white;
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+}
+
+.container h2 {
+    color: #123456;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* INPUTS */
+input,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin: 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* BUTTONS */
+button {
+    background: #2874a6;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #123456;
+}
+
+/* INSTRUCTIONS */
+#instructions ul {
+    padding-left: 25px;
+}
+
+#instructions li {
+    margin: 10px 0;
+}
+
+/* TIMER */
+#timer {
+    text-align: center;
+    font-size: 42px;
+    color: #d63031;
+    margin: 15px;
+}
+
+/* MESSAGES */
+#loginMessage,
+#registerMessage,
+#adminMessage,
+#resultMessage,
+#contactResponse,
+#timerMessage {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background: #123456;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 22px;
+    }
+
+    nav {
+        position: static;
+    }
+
+    nav a {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .home h2 {
+        font-size: 27px;
+    }
+
+    .container {
+        margin: 20px 12px;
+        padding: 20px;
+    }
+}

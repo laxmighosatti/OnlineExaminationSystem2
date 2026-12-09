@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Examination and Assessment System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Online Examination and Assessment System</h1>
+        <p>Welcome to Online Examination Portal</p>
+    </header>
+
+    <!-- NAVIGATION BAR -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#student">Student Login</a>
+        <a href="#register">Registration</a>
+        <a href="#admin">Admin Login</a>
+        <a href="#about">About Us</a>
+        <a href="#instructions">Exam Instructions</a>
+        <a href="#results">View Results</a>
+        <a href="#contact">Contact Us</a>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="home">
+        <h2>Welcome Students!</h2>
+        <p>Attend your examination online easily and securely.</p>
+        <p>Learn, Practice, and Test Your Knowledge!</p>
+        <button onclick="showLogin()">Start Examination</button>
+    </section>
+
+    <!-- STUDENT LOGIN -->
+    <section id="student" class="container">
+        <h2>Student Login</h2>
+
+        <input type="text" id="username"
+               placeholder="Enter Username">
+
+        <input type="password" id="password"
+               placeholder="Enter Password">
+
+        <button onclick="studentLogin()">Login</button>
+        <p id="loginMessage"></p>
+    </section>
+
+    <!-- STUDENT REGISTRATION -->
+    <section id="register" class="container">
+        <h2>Student Registration</h2>
+
+        <input type="text" id="studentName"
+               placeholder="Enter Student Name">
+
+        <input type="email" id="email"
+               placeholder="Enter Email">
+
+        <input type="text" id="newUsername"
+               placeholder="Create Username">
+
+        <input type="password" id="newPassword"
+               placeholder="Create Password">
+
+        <button onclick="registerStudent()">Register</button>
+        <p id="registerMessage"></p>
+    </section>
+
+    <!-- ADMIN LOGIN -->
+    <section id="admin" class="container">
+        <h2>Admin Login</h2>
+
+        <input type="text" id="adminUsername"
+               placeholder="Admin Username">
+
+        <input type="password" id="adminPassword"
+               placeholder="Admin Password">
+
+        <button onclick="adminLogin()">Login</button>
+        <p id="adminMessage"></p>
+    </section>
+
+    <!-- ABOUT US -->
+    <section id="about" class="container">
+        <h2>About Us</h2>
+        <p>
+            The Online Examination and Assessment System is a
+            web-based application designed to conduct examinations
+            online.
+        </p>
+        <p>
+            It helps students attend examinations easily and allows
+            them to check their results. The system aims to make
+            examinations simple, fast, and efficient.
+        </p>
+    </section>
+
+    <!-- EXAM INSTRUCTIONS -->
+    <section id="instructions" class="container">
+        <h2>Exam Instructions</h2>
+        <ul>
+            <li>Login using your student username and password.</li>
+            <li>Read all questions carefully.</li>
+            <li>Select the correct answer for each question.</li>
+            <li>Do not refresh the page during the examination.</li>
+            <li>Complete the examination within the given time.</li>
+            <li>Submit your answers before the timer ends.</li>
+        </ul>
+        <button onclick="showLogin()">Login to Start</button>
+    </section>
+
+    <!-- EXAM TIMER -->
+    <section id="exam" class="container">
+        <h2>Examination Timer</h2>
+        <p>Remaining Time:</p>
+        <h2 id="timer">30:00</h2>
+        <p id="timerMessage">Your examination time will appear here.</p>
+    </section>
+
+    <!-- VIEW RESULTS -->
+    <section id="results" class="container">
+        <h2>View Results</h2>
+        <p>Check your examination results here.</p>
+
+        <input type="text" id="resultUsername"
+               placeholder="Enter Student Username">
+
+        <button onclick="viewResults()">Check Results</button>
+
+        <p id="resultMessage"></p>
+    </section>
+
+    <!-- CONTACT US -->
+    <section id="contact" class="container">
+        <h2>Contact Us</h2>
+        <p>If you have any questions, contact us.</p>
+
+        <input type="text" id="contactName"
+               placeholder="Enter Your Name">
+
+        <input type="email" id="contactEmail"
+               placeholder="Enter Your Email">
+
+        <textarea id="contactMessage"
+                  placeholder="Enter Your Message"></textarea>
+
+        <button onclick="sendMessage()">Send Message</button>
+
+        <p id="contactResponse"></p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Online Examination and Assessment System</p>
+        <p>Developed by CSD Students</p>
+        <p>© 2026 All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
